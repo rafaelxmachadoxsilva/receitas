@@ -1,2 +1,2 @@
 # Receitas da Avó e de Natal
-Segunda linha alterada no main
+Alteração da linha 2, passo 1
