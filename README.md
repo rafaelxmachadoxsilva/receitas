@@ -1,2 +1,2 @@
-# Receitas de Natal
+# Receitas da Avó e de Natal
 Repositório de Receitas
